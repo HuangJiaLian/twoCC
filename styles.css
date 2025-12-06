@@ -1,0 +1,72 @@
+/* Dual Subtitles Styles */
+
+#dual-subtitle-container {
+  position: absolute !important;
+  bottom: 60px !important;
+  left: 50% !important;
+  transform: translateX(-50%) !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  gap: 4px !important;
+  z-index: 2147483647 !important;  /* Maximum z-index */
+  pointer-events: none !important;
+  max-width: 90% !important;
+  width: 100% !important;
+  text-align: center !important;
+}
+
+.dual-subtitle {
+  padding: 6px 16px !important;
+  border-radius: 4px !important;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif !important;
+  font-weight: 500 !important;
+  line-height: 1.3 !important;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.9),
+               -1px -1px 2px rgba(0, 0, 0, 0.9),
+               1px -1px 2px rgba(0, 0, 0, 0.9),
+               -1px 1px 2px rgba(0, 0, 0, 0.9) !important;
+  max-width: 100% !important;
+  word-wrap: break-word !important;
+}
+
+.dual-subtitle:empty {
+  display: none !important;
+}
+
+.dual-subtitle.primary {
+  color: #ffffff !important;
+  background: rgba(0, 0, 0, 0.8) !important;
+  font-size: 24px !important;
+}
+
+.dual-subtitle.secondary {
+  color: #ffeb3b !important;
+  background: rgba(0, 0, 0, 0.8) !important;
+  font-size: 24px !important;
+}
+
+/* Ensure subtitles are visible in fullscreen */
+:fullscreen #dual-subtitle-container,
+:-webkit-full-screen #dual-subtitle-container,
+:-moz-full-screen #dual-subtitle-container {
+  position: fixed;
+  bottom: 80px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  #dual-subtitle-container {
+    bottom: 50px;
+    max-width: 95%;
+  }
+  
+  .dual-subtitle {
+    padding: 3px 8px;
+  }
+  
+  .dual-subtitle.primary,
+  .dual-subtitle.secondary {
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="16" fill="#1a1a2e"/>
+  
+  <!-- Video screen area -->
+  <rect x="12" y="20" width="104" height="60" rx="4" fill="#0d0d1a"/>
+  
+  <!-- Play button hint -->
+  <polygon points="56,45 56,55 68,50" fill="rgba(255,255,255,0.3)"/>
+  
+  <!-- Subtitle bars -->
+  <rect x="16" y="68" width="96" height="20" rx="3" fill="rgba(0,0,0,0.8)"/>
+  <text x="64" y="82" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="12" font-weight="500">Hello, welcome!</text>
+  
+  <rect x="20" y="90" width="88" height="16" rx="3" fill="rgba(0,0,0,0.7)"/>
+  <text x="64" y="101" text-anchor="middle" fill="#ffeb3b" font-family="Arial, sans-serif" font-size="10" font-weight="500">你好，欢迎！</text>
+  
+  <!-- Badge -->
+  <circle cx="100" cy="32" r="14" fill="#e50914"/>
+  <text x="100" y="36" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="10" font-weight="bold">2x</text>
+  
+  <!-- Title -->
+  <text x="64" y="120" text-anchor="middle" fill="#888" font-family="Arial, sans-serif" font-size="10">Dual Subtitles</text>
+</svg>
